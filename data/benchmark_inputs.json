@@ -1,0 +1,1 @@
+{"repetitions":7,"calls_per_series":100,"module_counts":[10,20,40,80,160],"question_counts":[10,20,40,80,160],"registry_sizes":[100,1000,10000,100000],"group_sizes":[25,50,100,200,400],"modules_per_listener":10,"fixed_date":"2026-11-20","seed":0}

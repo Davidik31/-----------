@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.class
+java/build/
+.idea/
+.vscode/
+.DS_Store
