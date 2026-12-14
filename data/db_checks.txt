@@ -1,0 +1,12 @@
+﻿OK missing (25.0, False)
+OK below (100.0, False)
+OK range CHECK constraint failed
+OK duplicate UNIQUE constraint failed
+OK orphan FOREIGN KEY constraint failed
+OK threshold (100.0, True)
+OK skip invalid transition
+OK dates CHECK constraint failed
+OK issue issued
+OK second UNIQUE constraint failed
+OK foreign_keys []
+OK integrity ok
